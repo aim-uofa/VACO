@@ -30,18 +30,6 @@ VACO predicts which vertices of a 3D hand mesh are in contact from a single RGB 
 - **Joint reconstruction and contact training.** VACO fine-tunes a WiLoR backbone for both tasks and perturbs vertex projections during training to improve tolerance to pose errors.
 - **Contact priors for reconstruction.** VACO estimates which vertices to constrain to the object surface in [AGILE](https://github.com/aim-uofa/AGILE). The contact prior reduces mean right-hand Chamfer distance from 23.11 mm to 12.46 mm across four HO3D-v3 test sequences.
 
-## Benchmark Results
-
-One VACO checkpoint is evaluated across all five benchmarks without dataset-specific fine-tuning. The table reports per-image contact F1 from Table 1 of the paper.
-
-| Benchmark | Evaluation split | HACO | VACO |
-| --- | --- | ---: | ---: |
-| DexYCB | In-domain | 0.657 | **0.693** |
-| Hi4D | In-domain | 0.653 | **0.860** |
-| RICH | In-domain | 0.781 | **0.840** |
-| HOT3D | Held out during training | 0.560 | **0.615** |
-| HOCap | Held out during training | 0.461 | **0.488** |
-
 ## Code and Checkpoints
 
 The source code and pretrained checkpoints are pending release.
